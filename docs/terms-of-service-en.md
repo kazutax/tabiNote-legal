@@ -9,7 +9,7 @@ permalink: /terms-of-service-en.html
 
 [Japanese](https://kazutax.github.io/tabiNote-legal/terms-of-service.html)
 
-**Last updated**: November 2, 2026
+**Last updated**: December 25, 2026
 
 These Terms of Use ("Terms") govern your use of TabiNote (the "Service"). Please read these Terms before you use the Service.
 
@@ -27,7 +27,7 @@ The Service is developed and operated by an individual. The operator tries to pr
 
 ## 2. The Service
 
-2.1 The Service is a social networking service where you post and share records of a trip, and look at other people's trips. For each trip, you can set who can see it: Public, Friends only, Companions only, or Only me. The main features include creating and editing a trip, posting photos, adding companions to a trip, friends, likes, showing a trip on a map, filtering trips by user search and @mentions, and in-app notifications.
+2.1 The Service is a social networking service where you post and share records of a trip, and look at other people's trips. For each trip, you can set who can see it: Public, Friends only, Companions only, or Only me. The main features include creating and editing a trip, posting photos, adding companions to a trip, friends, likes, showing a trip on a map, the life timeline, maps of the places you have visited, filtering trips by user search and @mentions, and in-app notifications.
 
 The current version accepts photos only.
 
@@ -47,7 +47,7 @@ The current version accepts photos only.
 
 ---
 
-## 4. Violations of these Terms
+## 4. Prohibited conduct
 
 The following conduct is prohibited:
 
@@ -128,18 +128,20 @@ The following conduct is prohibited:
 
 7.1 The Service is provided as is. The operator does not guarantee that it is complete, accurate, or useful.
 
-7.2 The operator is not liable for any loss or damage arising from use of the Service.
+7.2 The operator is not liable for loss or damage to you arising from use of the Service, except where it is caused by the operator's intent or gross negligence.
 
-7.3 The operator is not liable for damage in the following cases:
+7.3 Despite section 7.2, if the operator's negligence (other than gross negligence) causes you loss or damage, the operator's liability is limited to ordinary and direct damage that you actually suffered.
+
+7.4 Except where caused by the operator's intent or gross negligence, the operator is not liable for damage in the following cases:
 - Interruption, suspension, or ending of the Service
 - Loss or corruption of data
 - Defects or failures of the system
 - Unauthorized access by a third party
 - Any other cause not attributable to the operator
 
-7.4 The Service is not liable for trouble between users.
+7.5 Users should resolve disputes between themselves. The operator is not liable for them, except where caused by the operator's intent or gross negligence.
 
-7.5 Maps and geographic information shown in the Service, including borders, regional divisions, and place names, are simplified representations for showing records of visits. They are based on geographic data provided by third parties. These displays do not state any position of the operator on the recognition of a state, sovereignty, territory, or any other geopolitical matter. The operator does not guarantee that they are accurate or current.
+7.6 Maps and geographic information shown in the Service, including borders, regional divisions, and place names, are simplified representations for showing records of visits. They are based on geographic data provided by third parties. These displays do not state any position of the operator on the recognition of a state, sovereignty, territory, or any other geopolitical matter. The operator does not guarantee that they are accurate or current.
 
 ---
 
@@ -147,9 +149,9 @@ The following conduct is prohibited:
 
 8.1 The operator may change, add, or remove contents of the Service without notice.
 
-8.2 The operator may pause or end the Service without notice.
+8.2 The operator may pause or end the Service. Except for urgent maintenance or a failure, the operator will announce it in the Service in advance where possible.
 
-8.3 If the Service ends, your data may be deleted.
+8.3 If the operator decides to end the Service, it will announce this a reasonable time in advance. When the Service ends, your data may be deleted.
 
 ---
 

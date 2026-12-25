@@ -9,11 +9,11 @@ permalink: /privacy-policy-en.html
 
 [Japanese](https://kazutax.github.io/tabiNote-legal/privacy-policy.html)
 
-**Last updated**: November 2, 2026
+**Last updated**: December 25, 2026
 
 TabiNote (the "App") respects your privacy and tries to protect personal information. This Privacy Policy explains the information the App collects, uses, and stores.
 
-The App is developed and operated by an individual. The operator handles collected information with care. Because the App is run by an individual, the operator does not guarantee security on the scale of a large service.
+The App is developed and operated by an individual, Kazuki Takahashi. The operator handles collected information with care. Because the App is run by an individual, the operator does not guarantee security on the scale of a large service.
 
 ---
 
@@ -38,15 +38,19 @@ You can create an account either by registering an email address and a password,
 - **Location**:
   - GPS information in a photo (EXIF data)
   - A place you enter by hand
-  - Your device's location, if you allow location access. It is used to show your current location on the map and to set location on a photo automatically.
+  - Your device's location, if you allow location access. It is used to show your current location on the map, and to set a location for a photo that has none.
+  - The location of a photo or a place is saved as latitude and longitude, and is shown on the map to the audience you selected for the trip. The App converts image files before upload, and the stored file does not contain EXIF information such as where the photo was taken.
 - **Tags**: Place tags, custom tags, and similar tags.
+- **Trip details**: Genre, transportation, trip expenses and their currency, and the language a trip is written in.
+- **Notes for each year**: A short note you write for a year on the life timeline. Only you can see it.
 
 ### 1.3 Other information
 - **Friends**: Information about friend requests, approvals, and your friends list.
 - **Likes**: How the like feature is used on a trip.
 - **Notifications**: Information shown in the in-app notification list, including friend requests, invitations to a trip, likes, and updates to a trip.
 - **Notification settings**: Whether each of those notification types is on or off.
-- **The device's notification permission**: If you allow notifications on your device, the App uses that permission for badges and similar display. You can still use the in-app notification list if you do not allow them.
+- **The device's notification permission**: If you allow notifications on your device, the App uses that permission for badges and similar display, and for "One year ago today" reminders that are created on your device. You can turn those reminders off in Settings. You can still use the in-app notification list if you do not allow notifications.
+- **App settings**: Your app language, display region, currency, and the country used for the map of places you have visited. The first values are set from your device's language and your App Store country or region. Your app language is also saved with your account, so that account emails (such as confirmation and password reset) are sent in that language.
 
 ### 1.4 Optional profile details (if you enter them in Settings)
 - **Date of birth**, **gender**, **place of residence (country and city)**, and **travel style** (for example, traveling alone or a family trip): You may enter these in account settings. You can leave them blank and still use the App's main features.
@@ -75,6 +79,8 @@ The App uses collected information for the following purposes.
 - Likes, and achievements (prefectures and countries you have visited, and similar records)
 - Showing a trip on a map, and filtering trips by user search and @mentions
 - Delivering in-app notifications, and applying your notification settings
+- Showing the life timeline and your notes for each year
+- Applying your language, region, and currency settings, and choosing the language of account emails
 
 ### 2.2 Improving the Service
 - Checking how the App behaves, and fixing defects
@@ -117,6 +123,23 @@ The App uses the following third-party services. Data is stored with Supabase an
 - **Privacy policy**: https://www.apple.com/legal/privacy/
 - **Note**: If you hide your email address, the App receives a hidden forwarding address issued by Apple. Your real email address is not shared with the App. To check or disconnect the Apple Account link, use Settings → [your name] → Sign-In & Security → Sign in with Apple on your device.
 
+### 3.4 Apple Maps (MapKit)
+- **Used for**: Showing maps, searching for places, and looking up place names from a photo's location
+- **Provider**: Apple Inc.
+- **Information sent**: The area of the map being shown, words you type into a search, and the latitude and longitude of a photo whose place name is looked up. Your account information is not sent.
+- **Privacy policy**: https://www.apple.com/legal/privacy/
+
+### 3.5 Mailgun
+- **Used for**: Sending account emails, such as sign-up confirmation, password reset, and email address change confirmation
+- **Information sent**: The recipient's email address and the content of the email
+- **Provider**: Mailgun Technologies, Inc. (United States, part of the Sinch Group)
+- **Privacy policy**: https://www.mailgun.com/legal/privacy-policy/
+
+### 3.6 Where data is stored
+- The database (Supabase) is stored on servers in Japan (Tokyo).
+- Photos and profile images (Cloudflare R2) are stored on servers in the Asia-Pacific region.
+- Account emails are sent through a provider in the United States (Mailgun).
+
 ---
 
 ## 4. Storage and security
@@ -148,8 +171,9 @@ You have the following rights.
 
 ### 5.3 Managing location
 - GPS information in a photo may be read automatically from the photo's EXIF data.
+- That location is shown on the map as a place on the trip. In a Public trip, other users can see it too. Before you post, check that it does not include a place you want to keep private, such as somewhere near your home.
 - Your device's location is managed by the operating system's settings and by the permission dialog when you use the App.
-- If you do not want to share location, consider removing location information before you upload a photo.
+- If you do not want to share location, consider removing location information before you upload a photo, or choosing a narrower audience for the trip.
 - If you refuse access to the photo library or to your device's location, you can still enter a place by hand.
 
 ### 5.4 Managing notifications
@@ -184,19 +208,19 @@ The audience setting controls who can see a trip and its media in the App. Photo
 
 ## 7. Use by minors
 
-The App is not aimed mainly at a particular age group. If a minor uses the App, a parent or guardian should give permission first. The App does not intentionally collect personal information from minors.
+The App is intended for people aged 13 and over. Children under 13 may not use the App. If you are under 18, use the App with permission from a parent or guardian. If the operator learns that it holds personal information from a child under 13, the operator will delete it.
 
 ---
 
 ## 8. Changes to this Privacy Policy
 
-This Privacy Policy may change without notice. If there is an important change, the App will notify you in the App. If you keep using the App after a change, you are deemed to have agreed to the changed Privacy Policy.
+This Privacy Policy may change. A minor change takes effect when the revised Policy is posted. For an important change, such as a change to the information collected or how it is used, the App will notify you in the App in advance. If you keep using the App after a change, you are deemed to have agreed to the changed Privacy Policy.
 
 ---
 
 ## 9. Contact
 
-For questions or comments about this Privacy Policy, email:
+For questions or comments about this Privacy Policy, or for a complaint or request about how your personal information is handled, email the operator. This address is also the contact for personal data protection.
 
 - **support@kazutak.com**
 
