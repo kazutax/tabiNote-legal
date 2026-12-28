@@ -9,7 +9,7 @@ permalink: /privacy-policy-en.html
 
 [Japanese](https://kazutax.github.io/tabiNote-legal/privacy-policy.html)
 
-**Last updated**: December 25, 2026
+**Last updated**: December 28, 2026
 
 TabiNote (the "App") respects your privacy and tries to protect personal information. This Privacy Policy explains the information the App collects, uses, and stores.
 
@@ -208,7 +208,7 @@ The audience setting controls who can see a trip and its media in the App. Photo
 
 ## 7. Use by minors
 
-The App is intended for people aged 13 and over. Children under 13 may not use the App. If you are under 18, use the App with permission from a parent or guardian. If the operator learns that it holds personal information from a child under 13, the operator will delete it.
+The App is intended for people aged 13 and over. Children under 13 may not use the App. If you are under 18, use the App with permission from a parent or guardian. If you live in Quebec, Canada, and are under 14, you may use the App only with consent from a parent or guardian. If the operator learns that it holds personal information from a child under 13, the operator will delete it.
 
 ---
 
@@ -220,7 +220,7 @@ This Privacy Policy may change. A minor change takes effect when the revised Pol
 
 ## 9. Contact
 
-For questions or comments about this Privacy Policy, or for a complaint or request about how your personal information is handled, email the operator. This address is also the contact for personal data protection.
+For questions or comments about this Privacy Policy, or for a complaint or request about how your personal information is handled, email the operator. This address is also the contact for personal data protection. The operator, Kazuki Takahashi, is responsible for protecting personal information.
 
 - **support@kazutak.com**
 
